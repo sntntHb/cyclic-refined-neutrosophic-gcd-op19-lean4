@@ -1,6 +1,6 @@
 # Complete Resolution of Open Problem 19: GCD Dichotomy in $`n`$-Cyclic Refined Neutrosophic Rings of Integers
 
-[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![unsolved-science](https://img.shields.io/badge/unsolved--science-FORM--20223-purple)](https://github.com/Okidoki9903/unsolved-science)
+[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![unsolved-science PR #5014](https://img.shields.io/badge/unsolved--science-PR%20%235014-brightgreen.svg)](https://github.com/Okidoki9903/unsolved-science/pull/5014)
 
 This folder contains a complete, machine-verified resolution of **Open Problem 19** from:
 
