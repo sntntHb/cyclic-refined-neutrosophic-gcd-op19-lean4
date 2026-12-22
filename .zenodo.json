@@ -1,0 +1,27 @@
+{
+  "title": "Formal Resolution of Open Problem 19 (Basheer, Ahmad & Ali, 2022): GCD and Bézout Dichotomy in n-Cyclic Refined Neutrosophic Rings of Integers",
+  "description": "<p>This work provides a complete constructive resolution of Open Problem 19 (catalog ID FORM-20223) from A. Alrida Basheer, Katy D. Ahmad, and Rozina Ali, <em>On Some Open Problems About n-Cyclic Refined Neutrosophic Rings And Number Theory</em> (<em>Journal of Neutrosophic and Fuzzy Systems</em> 3(2), 2022, pp. 37–42, DOI 10.54216/jnfs.030204). Open Problem 19 asks for an algorithm to compute greatest common divisors (GCDs) in the <em>n</em>-cyclic refined neutrosophic ring of integers ℤₙ(<em>I</em>) = {<em>a</em>₀ + <em>a</em>₁<em>I</em>₁ + … + <em>a</em>ₙ<em>I</em>ₙ : <em>a</em>ᵢ ∈ ℤ} with cyclic indeterminacy multiplication <em>I</em>ᵢ<em>I</em>ⱼ = <em>I</em>₍ᵢ₊ⱼ₎ ₘₒₔ ₙ (representing residue 0 by <em>I</em>ₙ).</p><p>We establish a sharp dichotomy across all <em>n</em> ≥ 1. For <em>n</em> = 1, ℤ₁(<em>I</em>) is a Bézout ring and hence a GCD ring: every pair <em>x</em> = <em>x</em>₀ + <em>x</em>₁<em>I</em>₁, <em>y</em> = <em>y</em>₀ + <em>y</em>₁<em>I</em>₁ has an explicitly computable GCD <em>d</em> = <em>d</em>₀ + <em>d</em>₁<em>I</em>₁ given by <em>d</em>₀ = gcd(<em>x</em>₀, <em>y</em>₀) and <em>d</em>₁ = gcd(<em>x</em>₀ + <em>x</em>₁, <em>y</em>₀ + <em>y</em>₁) − <em>d</em>₀, together with explicit Bézout witnesses <em>u</em>, <em>v</em> satisfying <em>ux</em> + <em>vy</em> = <em>d</em>. Conversely, for every <em>n</em> ≥ 2, ℤₙ(<em>I</em>) is not a GCD ring (and not Bézout): the uniform pair of regular (non-zero-divisor) elements <em>X</em>ₙ = <em>n</em>³ and <em>Y</em>ₙ = <em>n</em>³ − <em>n</em>(<em>n</em> − 1)∑(<em>k</em>=1..<em>n</em>) <em>I</em>ₖ admits common divisors <em>C</em>₁ = <em>n</em> and <em>C</em>₂ = <em>n</em>² − (<em>n</em> − 1)∑(<em>k</em>=1..<em>n</em>) <em>I</em>ₖ, yet has no greatest common divisor in ℤₙ(<em>I</em>). Consequently, no total GCD algorithm can exist for any <em>n</em> ≥ 2, even on regular elements.</p><p>The complete ring construction, algorithm, counterexample family, and dichotomy theorems are formalized in <code>CyclicRefinedNeutrosophicGCD.lean</code> (1,402 lines), a standalone zero-import <code>Init</code>-only Lean 4 (v4.36.0) development using only standard core axioms, paired with a stdlib-only Python verification script (<code>verify_all.py</code>). Source repository: https://github.com/sntntHb/cyclic-refined-neutrosophic-gcd-op19-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "neutrosophic rings",
+    "greatest common divisor",
+    "Bézout rings",
+    "commutative algebra",
+    "number theory"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.54216/jnfs.030204",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}

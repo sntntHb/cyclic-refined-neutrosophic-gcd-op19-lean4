@@ -1,6 +1,6 @@
 # Complete Resolution of Open Problem 19: GCD Dichotomy in $`n`$-Cyclic Refined Neutrosophic Rings of Integers
 
-[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![unsolved-science PR #5014](https://img.shields.io/badge/unsolved--science-PR%20%235014-brightgreen.svg)](https://github.com/Okidoki9903/unsolved-science/pull/5014)
+[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![unsolved-science PR #5014](https://img.shields.io/badge/unsolved--science-PR%20%235014-brightgreen.svg)](https://github.com/Okidoki9903/unsolved-science/pull/5014) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25542596.svg)](https://doi.org/10.5281/zenodo.25542596)
 
 This folder contains a complete, machine-verified resolution of **Open Problem 19** from:
 
@@ -44,3 +44,9 @@ Or compile the Lean 4 proof directly:
 ```bash
 lean CyclicRefinedNeutrosophicGCD.lean
 ```
+
+## Citation
+
+- **Version DOI (`v1.0.0`):** [10.5281/zenodo.25542596](https://doi.org/10.5281/zenodo.25542596)
+- **Concept DOI (all versions):** [10.5281/zenodo.25542595](https://doi.org/10.5281/zenodo.25542595)
+- **Zenodo Record:** https://zenodo.org/record/25542596
